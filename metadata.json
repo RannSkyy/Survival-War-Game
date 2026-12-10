@@ -1,0 +1,6 @@
+{
+  "name": "Survival War",
+  "description": "A dark medieval roguelike survival action game. Battle endless waves of monsters, evolve your weapons, choose tactical buffs, and survive deadly bosses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
